@@ -6,3 +6,8 @@ gcp_service_account.json
 *.json
 EOF
 
+
+# Secrets
+.env
+gcp_service_account.json
+*.json
