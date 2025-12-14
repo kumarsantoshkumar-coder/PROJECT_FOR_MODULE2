@@ -1,6 +1,8 @@
-solutions/
-.DS_Store
-.ipynb_checkpoints/
-# Windows Zone.Identifier
-*:Zone.Identifier
-*.Zone.Identifier
+cat <<EOF >> .gitignore
+
+# Secrets
+.env
+gcp_service_account.json
+*.json
+EOF
+
