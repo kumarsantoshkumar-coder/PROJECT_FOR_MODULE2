@@ -1,0 +1,2 @@
+# PROJECT_FOR_MODULE2
+bq_dbt

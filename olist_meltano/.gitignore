@@ -1,3 +1,7 @@
-/venv
-/.meltano
 .env
+gcp_service_account.json
+.meltano/
+output/
+__pycache__/
+*.pyc
+
